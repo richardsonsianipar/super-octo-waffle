@@ -1,0 +1,71 @@
+<html lang="id_ID">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Detail Dokumen</title>
+    <link href="/assets/6623081f/css/font-awesome.min.css" rel="stylesheet">
+<link href="/assets/62dd8808/css/bootstrap.css" rel="stylesheet">
+<link href="/assets/277d9ca3/css/AdminLTE.min.css" rel="stylesheet">
+<link href="/assets/277d9ca3/css/skins/_all-skins.min.css" rel="stylesheet"></head>
+<body class="login-page">
+<div class="login-box" style="margin-top:2%;" >
+    <div class="row">
+        <div class="col-md-12">
+            <div class="box box-info">
+                <div class="box-header">
+                    <h4 class="card-title">Detail Tanda Tangan Elektronik</h3>
+                
+                </div>
+                <div class="login-box-body">
+                                        <table class="table table-bordered">
+                        <tr>
+                            <th>Jenis Dokumen</th>
+                            <td>Surat Keterangan Sehat</td>
+                        </tr>
+                        <tr>
+                            <th>ID Dokumen</th>
+                            <td>phczBXqrBPdf72sIL1Mn3_6xtNQSUwBu</td>
+                        </tr>
+                        <tr>
+                            <th>No Surat</th>
+                            <td>023/SKS/11/2025</td>
+                        </tr>
+                        <tr>
+                            <th>Tanggal Surat</th>
+                            <td>023-11-2025</td>
+                        </tr>
+                        <tr>
+                            <th>Dibuat Di</th>
+                            <td>KLINIK PRATAMA RAWAT JALAN INDRIA MEDICARE</td>
+                        </tr>
+                        <tr>
+                            <th>Alamat</th>
+                            <td>Jl. Raya Kampung Sawah No. 30 RT 05 RW 004 (Ruko D'Tamarine), <br> PONDOKMELATI, KOTA BEKASI</td>
+                        </tr>
+                        <tr>
+                            <th>Dibuat Pada</th>
+                            <td>04-06-2025 18:00:25</td>
+                        </tr>
+                        <tr>
+                            <th>Penanda Tangan</th>
+                            <td>dr. IKRIMA WULANURI</td>
+                        </tr>
+                        <tr>
+                            <th>No Identitas</th>
+                            <td>SIP. 440/1610/SIPD/DPM-PTSP.24</td>
+                        </tr>
+                    </table>
+
+    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /.login-box -->
+
+<script src="/assets/faded350/jquery.js"></script>
+<script src="/assets/de0b355e/yii.js"></script>
+<script src="/assets/6fdd8808/js/bootstrap.js"></script>
+<script src="/assets/277c9ca3/js/adminlte.min.js"></script></body>
+</html>
